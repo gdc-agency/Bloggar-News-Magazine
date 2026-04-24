@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom'
-import about from '../../images/blog/about-widget.jpg'
+import about from '../../images/blog/img-1.jpg'
 import Breaking from '../../api/breaking'
 
 const SubmitHandler = (e) => {

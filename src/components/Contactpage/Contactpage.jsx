@@ -1,8 +1,8 @@
 import React from 'react';
 import ContactForm from '../ContactFrom/ContactForm'
-import icon1 from '../../images/icon/home.svg'
-import icon2 from '../../images/icon/mail-2.svg'
-import icon3 from '../../images/icon/app.svg'
+import icon1 from '../../images/ft-icon/1.png'
+import icon2 from '../../images/ft-icon/2.png'
+import icon3 from '../../images/ft-icon/3.png'
 
 const Contactpage = () => {
 

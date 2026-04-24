@@ -1,23 +1,25 @@
 // images
-import blogImg1 from "../images/blog/img-10.jpg";
-import blogImg2 from "../images/blog/img-11.jpg";
-import blogImg3 from "../images/blog/img-12.jpg";
+// Fallback: many original assets (img-7..12, lifestyle/foods/business) were removed.
+// Reuse the remaining blog images so Vite can compile.
+import blogImg1 from "../images/blog/img-1.jpg";
+import blogImg2 from "../images/blog/img-2.jpg";
+import blogImg3 from "../images/blog/img-3.jpg";
 
-import blogSingleImg1 from "../images/blog/img-10.jpg";
-import blogSingleImg2 from "../images/blog/img-11.jpg";
-import blogSingleImg3 from "../images/blog/img-12.jpg";
+import blogSingleImg1 from "../images/blog/img-1.jpg";
+import blogSingleImg2 from "../images/blog/img-2.jpg";
+import blogSingleImg3 from "../images/blog/img-3.jpg";
 
-import lifstyle1 from '../images/lifestyle/img-1.jpg' 
-import lifstyle2 from '../images/lifestyle/img-2.jpg' 
-import lifstyle3 from '../images/lifestyle/img-3.jpg' 
+import lifstyle1 from "../images/blog/img-4.jpg";
+import lifstyle2 from "../images/blog/img-5.jpg";
+import lifstyle3 from "../images/blog/img-6.jpg";
 
-import Food1 from '../images/foods/img-1.jpg' 
-import Food2 from '../images/foods/img-2.jpg' 
-import Food3 from '../images/foods/img-3.jpg' 
+import Food1 from "../images/blog/img-1.jpg";
+import Food2 from "../images/blog/img-2.jpg";
+import Food3 from "../images/blog/img-3.jpg";
 
-import Business1 from '../images/business/img-1.jpg' 
-import Business2 from '../images/business/img-2.jpg' 
-import Business3 from '../images/business/img-3.jpg' 
+import Business1 from "../images/blog/img-4.jpg";
+import Business2 from "../images/blog/img-5.jpg";
+import Business3 from "../images/blog/img-6.jpg";
 
 
 

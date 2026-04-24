@@ -1,30 +1,42 @@
-import pimg1 from '../images/project/img-1.jpg'
-import pimg2 from '../images/project/img-2.jpg'
-import pimg3 from '../images/project/img-3.jpg'
-import pimg4 from '../images/project/img-31.jpg'
-import pimg5 from '../images/project/img-4.jpg'
-import pimg6 from '../images/project/img-5.jpg'
-import pimg7 from '../images/project/img-6.jpg'
-import pimg8 from '../images/project/img-7.jpg'
-import pimg9 from '../images/project/img-8.jpg'
-import pimg10 from '../images/project/1.png'
-import pimg11 from '../images/project/2.png'
-import pimg12 from '../images/project/3.png'
-import pimg13 from '../images/project/4.png'
+// Fallback: the original `project/` + `project-single/` assets were removed.
+// Reuse existing images so Vite can compile.
+import img1 from '../images/blog/img-1.jpg'
+import img2 from '../images/blog/img-2.jpg'
+import img3 from '../images/blog/img-3.jpg'
+import img4 from '../images/blog/img-4.jpg'
+import img5 from '../images/blog/img-5.jpg'
+import img6 from '../images/blog/img-6.jpg'
+import icon1 from '../images/ft-icon/1.png'
+import icon2 from '../images/ft-icon/2.png'
+import icon3 from '../images/ft-icon/3.png'
+import icon4 from '../images/ft-icon/4.png'
 
-import ps1img1 from '../images/project-single/1.jpg'
-import ps1img2 from '../images/project-single/2.jpg'
-import ps1img3 from '../images/project-single/3.jpg'
-import ps1img4 from '../images/project-single/4.jpg'
-import ps1img5 from '../images/project-single/1.jpg'
-import ps1img6 from '../images/project-single/2.jpg'
-import ps1img7 from '../images/project-single/3.jpg'
-import ps1img8 from '../images/project-single/5.jpg'
-import ps1img9 from '../images/project-single/6.jpg'
+const pimg1 = img1
+const pimg2 = img2
+const pimg3 = img3
+const pimg4 = img4
+const pimg5 = img5
+const pimg6 = img6
+const pimg7 = img1
+const pimg8 = img2
+const pimg9 = img3
+const pimg10 = icon1
+const pimg11 = icon2
+const pimg12 = icon3
+const pimg13 = icon4
 
+const ps1img1 = img1
+const ps1img2 = img2
+const ps1img3 = img3
+const ps1img4 = img4
+const ps1img5 = img5
+const ps1img6 = img6
+const ps1img7 = img1
+const ps1img8 = img2
+const ps1img9 = img3
 
-import psub1img1 from '../images/project-single/p1.jpg'
-import psub1img2 from '../images/project-single/p2.jpg'
+const psub1img1 = img5
+const psub1img2 = img6
 
 
 const Projects = [
@@ -146,6 +158,6 @@ const Projects = [
        subTitle:'Business Consulting', 
     },
     
-]
+];
 
 export default Projects;

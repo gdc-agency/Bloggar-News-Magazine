@@ -3,13 +3,15 @@ import blogImg1 from "../images/hero/img-1.jpg";
 import blogImg2 from "../images/hero/img-2.jpg";
 import blogImg3 from "../images/hero/img-3.jpg";
 import blogImg4 from "../images/hero/img-4.jpg";
-import blogImg5 from "../images/slider/slide-1.jpg";
-import blogImg6 from "../images/slider/slide-2.jpg";
+// Fallback: slider images were removed, reuse hero images.
+import blogImg5 from "../images/hero/img-1.jpg";
+import blogImg6 from "../images/hero/img-2.jpg";
 
-import blogSingleImg1 from "../images/slider/hero-single/img-1.jpg";
-import blogSingleImg2 from "../images/slider/hero-single/img-2.jpg";
-import blogSingleImg3 from "../images/slider/hero-single/img-3.jpg";
-import blogSingleImg4 from "../images/slider/hero-single/img-4.jpg";
+// Fallback: hero-single images were removed, reuse hero images.
+import blogSingleImg1 from "../images/hero/img-1.jpg";
+import blogSingleImg2 from "../images/hero/img-2.jpg";
+import blogSingleImg3 from "../images/hero/img-3.jpg";
+import blogSingleImg4 from "../images/hero/img-4.jpg";
 
 
 import avater1 from "../images/blog/blog-avater/img-1.jpg";

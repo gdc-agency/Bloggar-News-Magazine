@@ -1,6 +1,6 @@
 import React from 'react'
 import {Link} from 'react-router-dom'
-import erimg from '../../images/error-404.png'
+import erimg from '../../images/logo.png'
 
 
 const Error = (props) => {

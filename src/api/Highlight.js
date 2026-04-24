@@ -6,12 +6,13 @@ import blogImg4 from "../images/blog/img-4.jpg";
 import blogImg5 from "../images/blog/img-5.jpg";
 import blogImg6 from "../images/blog/img-6.jpg";
 
-import blogSingleImg1 from "../images/blog/blog-single/img-1.jpg";
-import blogSingleImg2 from "../images/blog/blog-single/img-2.jpg";
-import blogSingleImg3 from "../images/blog/blog-single/img-3.jpg";
-import blogSingleImg4 from "../images/blog/blog-single/img-4.jpg";
-import blogSingleImg5 from "../images/blog/blog-single/img-5.jpg";
-import blogSingleImg6 from "../images/blog/blog-single/img-6.jpg";
+// Fallback: blog-single assets were removed, reuse blog images.
+import blogSingleImg1 from "../images/blog/img-1.jpg";
+import blogSingleImg2 from "../images/blog/img-2.jpg";
+import blogSingleImg3 from "../images/blog/img-3.jpg";
+import blogSingleImg4 from "../images/blog/img-4.jpg";
+import blogSingleImg5 from "../images/blog/img-5.jpg";
+import blogSingleImg6 from "../images/blog/img-6.jpg";
 
 import avater1 from "../images/blog/blog-avater/img-1.jpg";
 import avater2 from "../images/blog/blog-avater/img-2.jpg";

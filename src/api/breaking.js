@@ -3,9 +3,11 @@ import blogImg1 from "../images/breaking-news/img-1.jpg";
 import blogImg2 from "../images/breaking-news/img-2.jpg";
 import blogImg3 from "../images/breaking-news/img-3.jpg";
 
-import blogSingleImg1 from "../images/breaking-news/breaking-single/img-1.jpg";
-import blogSingleImg2 from "../images/breaking-news/breaking-single/img-2.jpg";
-import blogSingleImg3 from "../images/breaking-news/breaking-single/img-3.jpg";
+// Fallback: the original "breaking-single" assets were removed.
+// Reuse the available breaking-news images for the single view.
+import blogSingleImg1 from "../images/breaking-news/img-1.jpg";
+import blogSingleImg2 from "../images/breaking-news/img-2.jpg";
+import blogSingleImg3 from "../images/breaking-news/img-3.jpg";
 
 
 

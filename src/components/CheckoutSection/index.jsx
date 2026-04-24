@@ -19,10 +19,12 @@ import { Link } from 'react-router-dom';
 import { totalPrice } from "../../utils";
 
 // images
-import visa from '../../images/icon/visa.png';
-import mastercard from '../../images/icon/mastercard.png';
-import skrill from '../../images/icon/skrill.png';
-import paypal from '../../images/icon/paypal.png';
+// Fallback: payment brand icons were removed from `src/images/icon/`.
+// Reuse existing small PNG icons to avoid broken imports.
+import visa from '../../images/ft-icon/1.png';
+import mastercard from '../../images/ft-icon/2.png';
+import skrill from '../../images/ft-icon/3.png';
+import paypal from '../../images/ft-icon/4.png';
 
 import CheckWrap from '../CheckWrap';
 
