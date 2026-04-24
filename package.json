@@ -1,0 +1,51 @@
+{
+  "name": "Bloggar",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.6",
+    "@mui/material": "^7.3.6",
+    "@reduxjs/toolkit": "^2.11.2",
+    "bootstrap": "^5.3.8",
+    "react": "^19.2.0",
+    "react-anchor-link-smooth-scroll": "^1.0.12",
+    "react-awesome-reveal": "^4.3.1",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "^19.2.0",
+    "react-medium-image-zoom": "^5.4.0",
+    "react-odometerjs": "^3.1.3",
+    "react-redux": "^9.2.0",
+    "react-responsive-masonry": "^2.7.1",
+    "react-router-dom": "^7.11.0",
+    "react-scroll": "^1.9.3",
+    "react-slick": "^0.31.0",
+    "react-toastify": "^11.0.5",
+    "redux-persist": "^6.0.0",
+    "simple-react-validator": "^1.6.2",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.0.3",
+    "yet-another-react-lightbox": "^3.28.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "sass": "^1.62.1",
+    "vite": "^7.2.4"
+  }
+}
