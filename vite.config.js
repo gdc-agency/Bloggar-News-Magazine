@@ -2,9 +2,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  // Use relative asset paths so the build works in subfolders
-  // (and when opening dist/index.html without a server).
-  base: "./",
+  // Use absolute base for Vercel/SPA routing.
+  base: "/",
   plugins: [
     react({
       babel: {

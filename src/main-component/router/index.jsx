@@ -35,7 +35,7 @@ const AllRoute = () => {
 
   return (
     <div className="App">
-      <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <BrowserRouter>
         <Routes>
           <Route path="/" element={<Homepage />} />
           <Route path="home" element={<Homepage />} />
