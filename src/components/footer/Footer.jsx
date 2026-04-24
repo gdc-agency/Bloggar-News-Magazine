@@ -82,8 +82,9 @@ const Footer = (props) => {
                 <div className="container">
                     <div className="row">
                         <div className="col col-xs-12">
-                            <p className="copyright"> Copyright &copy; 2023 Bloggar by <Link to="/index">wpOceans</Link>. All
-                                Rights Reserved.</p>
+                            <p className="copyright">
+                                <a href="https://globaldigitalcare.pk">© 2026 Global Digital Care.</a>
+                                 All Rights Reserved.</p>
                         </div>
                     </div>
                 </div>
